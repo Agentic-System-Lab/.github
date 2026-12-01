@@ -24,7 +24,7 @@ A local group chat for the real Claude Code, Codex, Grok, Cursor, Antigravity, C
 
 [![Harness Relay: the lead agent adapted the Three-way debate template into a team for the question, with a role each for Claude Code, Codex and Grok, waiting for you to confirm it](https://raw.githubusercontent.com/Agentic-System-Lab/harness-relay/main/docs/media/screenshot-en.png)](https://github.com/Agentic-System-Lab/harness-relay)
 
-- [Website](https://agentic-system-lab.github.io/harness-relay/) ([繁體中文](https://agentic-system-lab.github.io/harness-relay/zh-TW/)): a two-minute demo, how each question gets its team, and a quick start
+- [Website](https://harnessrelay.app/) ([繁體中文](https://harnessrelay.app/zh-TW/)): a two-minute demo, how each question gets its team, and a quick start
 - [User guide](https://github.com/Agentic-System-Lab/harness-relay/blob/main/docs/user-guide.md): sign in to each CLI, design teams as templates, then chat, approve and apply changes, and set up schedules and notifications
 - [Three ways to take turns](https://github.com/Agentic-System-Lab/harness-relay/blob/main/docs/user-guide.md#conversation-rules): a roundtable, parallel answers (each in its own git worktree when agents may edit files), or a relay passed on by `@mention`
 - English | [繁體中文](https://github.com/Agentic-System-Lab/harness-relay/blob/main/README.zh-TW.md) · [Sustainable Use License](https://github.com/Agentic-System-Lab/harness-relay/blob/main/LICENSE)
